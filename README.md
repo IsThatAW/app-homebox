@@ -8,9 +8,6 @@
 ![Project Maintenance][maintenance-shield]
 [![GitHub Activity][commits-shield]][commits]
 
-[![Sponsor Frenck via GitHub Sponsors][github-sponsors-shield]][github-sponsors]
-
-[![Support Frenck on Patreon][patreon-shield]][patreon]
 
 Inventory and organization system for the things in your home.
 
@@ -32,30 +29,7 @@ labels with QR codes to stick on the boxes themselves.
 
 [:books: Read the full app documentation][docs]
 
-## Support
-
-Got questions?
-
-You have several options to get them answered:
-
-- The [Home Assistant Community Apps Discord chat server][discord] for app
-  support and feature requests.
-- The [Home Assistant Discord chat server][discord-ha] for general Home
-  Assistant discussions and questions.
-- The Home Assistant [Community Forum][forum].
-- Join the [Reddit subreddit][reddit] in [/r/homeassistant][reddit]
-
-You could also [open an issue here][issue] GitHub.
-
 ## Contributing
-
-This is an active open-source project. We are always open to people who want to
-use the code or contribute to it.
-
-We have set up a separate document containing our
-[contribution guidelines](.github/CONTRIBUTING.md).
-
-Thank you for being involved! :heart_eyes:
 
 ## Authors & contributors
 
@@ -66,10 +40,6 @@ check [the contributor's page][contributors].
 
 ## We have got some Home Assistant apps for you
 
-Want some more functionality to your Home Assistant instance?
-
-We have created multiple apps for Home Assistant. For a full list, check out
-our [GitHub Repository][repository].
 
 ## License
 
@@ -95,14 +65,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-[commits-shield]: https://img.shields.io/github/commit-activity/y/hassio-addons/app-homebox.svg
-[commits]: https://github.com/hassio-addons/app-homebox/commits/main
-[contributors]: https://github.com/hassio-addons/app-homebox/graphs/contributors
-[discord-ha]: https://discord.gg/c5DvZ4e
-[discord]: https://discord.me/hassioaddons
-[docs]: https://github.com/hassio-addons/app-homebox/blob/main/homebox/DOCS.md
-[forum]: https://community.home-assistant.io/t/?u=frenck
-[frenck]: https://github.com/frenck
 [github-actions-shield]: https://github.com/hassio-addons/app-homebox/workflows/CI/badge.svg
 [github-actions]: https://github.com/hassio-addons/app-homebox/actions
 [github-sponsors-shield]: https://frenck.dev/wp-content/uploads/2019/12/github_sponsor.png
