@@ -1,4 +1,4 @@
 # https://contributors.home-assistant.io/apps/guides/repository/#create-the-repository
-name: homebox
+name: "homebox"
 url: 'https://github.com/IsThatAW/app-homebox'
-maintainer: Adam <isthataw94@proton.me>
+maintainer: "Adam <isthataw94@proton.me>"
