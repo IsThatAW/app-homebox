@@ -26,18 +26,12 @@ It also keeps maintenance logs against an item, so the boiler service and the
 lawnmower blade change have somewhere to live, and it can print sheets of
 labels with QR codes to stick on the boxes themselves.
 
-[:books: Read the full app documentation][docs]
-
-## Contributing
-
 ## Authors & contributors
 
 The original setup of this repository is by [Franck Nijhof][frenck].
 
 For a full list of all authors and contributors,
 check [the contributor's page][contributors].
-
-## We have got some Home Assistant apps for you
 
 
 ## License
